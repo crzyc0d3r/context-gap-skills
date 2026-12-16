@@ -1,4 +1,4 @@
-# context-gap-skills
+# Claude Code skills for missing context
 
 Two original Claude Code skills that close the two context gaps a
 `CLAUDE.md` file can never fix, no matter how carefully it is tuned:
@@ -42,22 +42,7 @@ stdlib-only scripts you can run directly:
 
 ## Architecture
 
-```mermaid
-flowchart TD
-    subgraph agent [Claude Code session]
-        TASK["task: build from a web spec<br/>against an existing backend"]
-    end
-    TASK --> WF["web-content-fetch skill"]
-    WF --> T1["tier 1: plain request"]
-    T1 -->|blocked / error| T2["tier 2: browser-profile request"]
-    T2 -->|blocked / error| T3["tier 3: scraping API<br/>(SCRAPER_API_URL + token, optional)"]
-    T1 & T2 & T3 --> TEXT["full page text -> build spec"]
-    TASK --> BS["backend-snapshot skill"]
-    BS --> SNAP["one-shot introspection:<br/>schema + FKs + indexes + counts + samples"]
-    SNAP --> DOC["single context document"]
-    TEXT --> CODE["agent writes code with complete context"]
-    DOC --> CODE
-```
+![Claude Code skills for missing context workflow from task: build from a web spec to agent writes code with complete context](docs/architecture.svg)
 
 ## Run it
 

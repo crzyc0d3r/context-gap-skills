@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="726" height="1121" viewBox="0 0 726 1121" role="img" aria-labelledby="title description">
+  <title id="title">Claude Code skills for missing context workflow from task: build from a web spec to agent writes code with complete context</title>
+  <desc id="description">task: build from a web spec against an existing backend → web-content-fetch skill. web-content-fetch skill → tier 1: plain request. tier 1: plain request → tier 2: browser-profile request (blocked / error). tier 2: browser-profile request → tier 3: scraping API (SCRAPER_API_URL + token, optional) (blocked / error). tier 1: plain request → full page text -&gt; build spec. tier 2: browser-profile request → full page text -&gt; build spec. tier 3: scraping API (SCRAPER_API_URL + token, optional) → full page text -&gt; build spec. task: build from a web spec against an existing backend → backend-snapshot skill. backend-snapshot skill → one-shot introspection: schema + FKs + indexes + counts + samples. one-shot introspection: schema + FKs + indexes + counts + samples → single context document. full page text -&gt; build spec → agent writes code with complete context. single context document → agent writes code with complete context.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
+    <g id="i-file" class="glyph"><path d="M4 10h16l5 6h19v25H4ZM4 22h40M12 31h13"/></g>
+    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
+    <g id="i-pen" class="glyph"><path d="M6 42l3-13L35 3l10 10-26 26-13 3ZM28 10l10 10M9 29l10 10M26 43h17"/></g>
+    <g id="i-send" class="glyph"><path d="M3 20 44 5 30 44l-9-16ZM21 28 44 5M21 28l-4 12 9-5"/></g>
+  </defs>
+  <rect x="1" y="1" width="724" height="1119" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <rect class="panel" x="250.5" y="8" width="308" height="204" rx="17"/>
+    <g class="gray"><path d="M327.38,192.45 C309.08,206.79 289.96,221.78 272.98,235.09" class="edge-bg"/><path d="M327.38,192.45 C309.08,206.79 289.96,221.78 272.98,235.09" class="edge"/><polygon class="arrow" points="275.59,237.62 265.26,241.14 271.14,231.94"/></g>
+    <g class="gray"><path d="M219.5,312.43 C219.5,327 219.5,344.35 219.5,360.21" class="edge-bg"/><path d="M219.5,312.43 C219.5,327 219.5,344.35 219.5,360.21" class="edge"/><polygon class="arrow" points="223.11,360.01 219.5,370.31 215.9,360.01"/></g>
+    <g class="red"><path d="M204.18,442.68 C199.34,454.54 194.47,468.14 191.5,481 188.03,496 186.01,512.59 184.85,527.79" class="edge-bg"/><path d="M204.18,442.68 C199.34,454.54 194.47,468.14 191.5,481 188.03,496 186.01,512.59 184.85,527.79" class="edge"/><polygon class="arrow" points="188.46,527.86 184.23,537.92 181.27,527.42"/></g>
+    <g class="red"><path d="M148.79,618.22 C143.84,625.34 139.43,633.06 136.5,641 127.62,665.05 125.05,693.03 125.1,717.6" class="edge-bg"/><path d="M148.79,618.22 C143.84,625.34 139.43,633.06 136.5,641 127.62,665.05 125.05,693.03 125.1,717.6" class="edge"/><polygon class="arrow" points="128.7,717.3 125.31,727.67 121.49,717.45"/></g>
+    <g class="gray"><path d="M301.77,442.87 C316.87,452.84 330.63,465.4 339.5,481 380.56,553.26 356.82,773.71 339.5,855 338.82,858.21 337.94,861.45 336.92,864.68" class="edge-bg"/><path d="M301.77,442.87 C316.87,452.84 330.63,465.4 339.5,481 380.56,553.26 356.82,773.71 339.5,855 338.82,858.21 337.94,861.45 336.92,864.68" class="edge"/><polygon class="arrow" points="340.41,865.63 333.45,874.03 333.65,863.12"/></g>
+    <g class="gray"><path d="M263.71,618.38 C271.75,624.92 278.97,632.43 284.5,641 328.11,708.64 326.91,806.08 321.26,863.53" class="edge-bg"/><path d="M263.71,618.38 C271.75,624.92 278.97,632.43 284.5,641 328.11,708.64 326.91,806.08 321.26,863.53" class="edge"/><polygon class="arrow" points="324.86,863.82 320.15,873.66 317.69,863.03"/></g>
+    <g class="gray"><path d="M200.59,831.45 C218.67,844.07 237.94,857.53 255.4,869.72" class="edge-bg"/><path d="M200.59,831.45 C218.67,844.07 237.94,857.53 255.4,869.72" class="edge"/><polygon class="arrow" points="256.97,866.43 263.35,875.28 252.84,872.34"/></g>
+    <g class="gray"><path d="M453.52,192.24 C464.59,205.84 476.14,220.03 486.55,232.83" class="edge-bg"/><path d="M453.52,192.24 C464.59,205.84 476.14,220.03 486.55,232.83" class="edge"/><polygon class="arrow" points="489.18,230.35 492.89,240.61 483.59,234.9"/></g>
+    <g class="gray"><path d="M522.5,312.43 C522.5,322.36 522.5,333.58 522.5,344.75" class="edge-bg"/><path d="M522.5,312.43 C522.5,322.36 522.5,333.58 522.5,344.75" class="edge"/><polygon class="arrow" points="526.11,344.52 522.5,354.82 518.9,344.52"/></g>
+    <g class="gray"><path d="M522.5,458.32 C522.5,506.24 522.5,578.86 522.5,626.37" class="edge-bg"/><path d="M522.5,458.32 C522.5,506.24 522.5,578.86 522.5,626.37" class="edge"/><polygon class="arrow" points="526.11,626.31 522.5,636.61 518.9,626.31"/></g>
+    <g class="gray"><path d="M344.02,946.21 C353.96,957.4 365.26,970.1 376,982.18" class="edge-bg"/><path d="M344.02,946.21 C353.96,957.4 365.26,970.1 376,982.18" class="edge"/><polygon class="arrow" points="378.48,979.55 382.63,989.64 373.09,984.34"/></g>
+    <g class="gray"><path d="M523.05,709.45 C522.75,761.95 517.42,865.98 483.5,946 478.26,958.34 470.76,970.46 462.69,981.47" class="edge-bg"/><path d="M523.05,709.45 C522.75,761.95 517.42,865.98 483.5,946 478.26,958.34 470.76,970.46 462.69,981.47" class="edge"/><polygon class="arrow" points="465.71,983.46 456.56,989.4 460.01,979.05"/></g>
+    <rect fill="var(--cluster)" x="304.5" y="12" width="200" height="34" rx="8"/><text x="404.5" y="34.6" class="head">Claude Code session</text>
+    <g class="ink"><rect class="node" x="270" y="70" width="269" height="122" rx="14"/><circle class="well" cx="301" cy="131" r="20"/><use xlink:href="#i-pen" transform="translate(287.8,117.8) scale(.55)"/><text x="425.5" y="102.5" class="main">task: build from a web</text><text x="425.5" y="125.5" class="main">spec</text><text x="425.5" y="148.5" class="sub">against an existing</text><text x="425.5" y="171.5" class="sub">backend</text></g>
+    <g class="blue"><rect class="node" x="81" y="244" width="277" height="68" rx="14"/><circle class="well" cx="112" cy="278" r="20"/><use xlink:href="#i-send" transform="translate(98.8,264.8) scale(.55)"/><text x="240.5" y="284" class="main">web-content-fetch skill</text></g>
+    <g class="blue"><rect class="node" x="99" y="374.5" width="241" height="68" rx="14"/><circle class="well" cx="130" cy="408.5" r="20"/><use xlink:href="#i-send" transform="translate(116.8,395.3) scale(.55)"/><text x="240.5" y="414.5" class="main">tier 1: plain request</text></g>
+    <g class="blue"><rect class="node" x="50.5" y="542" width="266" height="76" rx="14"/><circle class="well" cx="81.5" cy="580" r="20"/><use xlink:href="#i-file" transform="translate(68.3,566.8) scale(.55)"/><text x="204.5" y="574.5" class="main">tier 2: browser-profile</text><text x="204.5" y="597.5" class="main">request</text></g>
+    <g class="blue"><rect class="node" x="0" y="732" width="261" height="99" rx="14"/><circle class="well" cx="31" cy="781.5" r="20"/><use xlink:href="#i-send" transform="translate(17.8,768.3) scale(.55)"/><text x="151.5" y="764.5" class="main">tier 3: scraping API</text><text x="151.5" y="787.5" class="sub">(SCRAPER_API_URL +</text><text x="151.5" y="810.5" class="sub">token, optional)</text></g>
+    <g class="green"><rect class="node" x="159" y="878" width="311" height="68" rx="14"/><circle class="well" cx="190" cy="912" r="20"/><use xlink:href="#i-pen" transform="translate(176.8,898.8) scale(.55)"/><text x="335.5" y="918" class="main">full page text -&gt; build spec</text></g>
+    <g class="green"><rect class="node" x="385.5" y="244" width="274" height="68" rx="14"/><circle class="well" cx="416.5" cy="278" r="20"/><use xlink:href="#i-db" transform="translate(403.3,264.8) scale(.55)"/><text x="543.5" y="284" class="main">backend-snapshot skill</text></g>
+    <g class="green"><rect class="node" x="371" y="359" width="303" height="99" rx="14"/><circle class="well" cx="402" cy="408.5" r="20"/><use xlink:href="#i-grid" transform="translate(388.8,395.3) scale(.55)"/><text x="543.5" y="391.5" class="main">one-shot introspection:</text><text x="543.5" y="414.5" class="sub">schema + FKs + indexes +</text><text x="543.5" y="437.5" class="sub">counts + samples</text></g>
+    <g class="blue"><rect class="node" x="377" y="641" width="291" height="68" rx="14"/><circle class="well" cx="408" cy="675" r="20"/><use xlink:href="#i-file" transform="translate(394.8,661.8) scale(.55)"/><text x="543.5" y="681" class="main">single context document</text></g>
+    <g class="ink"><rect class="node" x="282" y="993" width="273" height="76" rx="14"/><circle class="well" cx="313" cy="1031" r="20"/><use xlink:href="#i-pen" transform="translate(299.8,1017.8) scale(.55)"/><text x="439.5" y="1025.5" class="main">agent writes code with</text><text x="439.5" y="1048.5" class="main">complete context</text></g>
+    <g class="red"><rect class="pill" x="195.5" y="485" width="138" height="30" rx="10"/><text x="264.5" y="505.6" class="badge">blocked / error</text></g>
+    <g class="red"><rect class="pill" x="140.5" y="660" width="138" height="30" rx="10"/><text x="209.5" y="680.6" class="badge">blocked / error</text></g>
+  </g>
+</svg>
